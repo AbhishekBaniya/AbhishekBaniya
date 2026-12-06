@@ -1,45 +1,51 @@
-# Hey, I'm Abhishek 👋
+# Abhishek Baniya
 
-Senior Software Engineer working primarily with Flutter, Dart, Android and iOS.
+**Senior Software Engineer | Mobile & Platform Engineering**
 
-I enjoy building mobile applications, working on application architecture, integrating backend services, and solving performance and reliability issues.
+I build mobile applications and software systems with a focus on architecture, performance, reliability and maintainability.
 
-Most of my work revolves around taking applications from development to production — improving existing codebases, building features, integrating APIs and making applications easier to maintain as they grow.
+I have 7+ years of experience in software development, working across mobile applications, native platforms, backend integrations and enterprise products. My primary focus is Flutter and Dart, with hands-on experience in native Android and iOS development.
 
-I prefer practical engineering decisions, clean code and solutions that solve real problems.
+I work across the application lifecycle — from architecture and implementation to integrations, debugging, optimization and production releases.
 
----
+### Areas of Work
 
-### What I work on
+- **Mobile Engineering:** Flutter, Dart, Android, Kotlin, iOS and Swift
+- **Architecture:** Clean Architecture, modular design, state management and scalable application structures
+- **Platform Engineering:** Native integrations, SDK development, deep linking and background processing
+- **Backend Integration:** REST APIs, GraphQL, authentication and real-time communication
+- **Data & Storage:** SQLite, Drift, Firebase, PostgreSQL and offline-first architecture
+- **Performance:** Memory management, caching, profiling and application optimization
+- **Engineering Infrastructure:** GitHub Actions, Fastlane, Docker and automated build workflows
 
-- Cross-platform mobile applications with Flutter
-- Native Android and iOS integrations
-- Application architecture and state management
-- REST API integration and backend communication
-- Local databases, offline-first functionality and data synchronization
-- Performance optimization and debugging
-- Firebase integrations, analytics and notifications
-- CI/CD workflows and mobile application releases
+### Technology
 
-### Technologies
+**Languages**
 
-**Mobile Development**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white)
-
-**Backend & Database**
-
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-**Tools & DevOps**
+**Frameworks & Platforms**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Databases & Cloud**
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+
+**Development & Delivery**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -47,26 +53,26 @@ I prefer practical engineering decisions, clean code and solutions that solve re
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 
-### Engineering interests
+### Selected Work
 
-- Clean Architecture and modular codebases
-- Offline-first application design
-- Mobile performance and memory optimization
-- Secure local data storage
-- Real-time communication
-- Backend architecture and distributed systems
-- Developer tooling and automation
+**[Expense Manager](https://github.com/AbhishekBaniya/Expense-Manager)**
 
-### A few things I enjoy
+An offline-first expense management application built with Flutter, Clean Architecture, GetX, encrypted Drift storage and Firebase integration.
 
-Outside day-to-day development, I enjoy exploring new technologies, understanding how things work under the hood, experimenting with backend systems and building personal projects.
+### Engineering Interests
 
-I'm always interested in learning something new and improving the way I engineer software.
+- Mobile and distributed system architecture
+- Secure data storage and application security
+- Offline-first systems and data synchronization
+- Native platform capabilities and SDK engineering
+- Performance profiling and memory management
+- Backend systems and developer infrastructure
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/abhishek-b-3431b8192)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aban12134@gmail.com)
 
 ---
 
-### Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-b-3431b8192)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/abhii.lab)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:aban12134@gmail.com)
+Building software, understanding systems and improving the engineering behind them.
